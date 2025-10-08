@@ -12,6 +12,11 @@
         nom: <input type="text" name="nom" id="">
         <input type="submit" value="envoyer" name="ok">
     </form>
+    <?php
+    if ($_SERVER['REQUEST_METHOD'] == 'post') {
+        echo "nkjdfhlgfhlfjcxvkfbkv";
+    }
+    ?>
 </body>
 
 </html>
